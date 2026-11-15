@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123540">
+<title>Pote a Pote · Termos de Uso</title>
+<style>
+  :root { --ink: #123540; --paper: #f4ecdc; --muted: #a9c0c4; --ochre: #f2b134; color-scheme: dark; }
+  body {
+    margin: 0; background: var(--ink); color: var(--paper);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main {
+    max-width: 680px; margin: 0 auto;
+    padding-block: calc(24px + env(safe-area-inset-top, 0px)) calc(40px + env(safe-area-inset-bottom, 0px));
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+  h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 4px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; color: var(--ochre); }
+  p, li { color: var(--paper); }
+  .meta { color: var(--muted); margin: 0; font-size: 14px; }
+  a { color: var(--ochre); }
+  [hidden] { display: none !important; }
+  .back { display: inline-block; padding: 8px 0; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html" id="back">‹ Voltar ao jogo</a>
+  <h1>Termos de Uso</h1>
+  <p class="meta">Pote a Pote · atualizados em 15 de novembro de 2026 · <a href="terms.html">English version</a></p>
+
+  <p>Estes termos valem para o uso do aplicativo <b>Pote a Pote</b> ("o jogo"), desenvolvido por <b>Raimundo Felipe da Silva Costa</b>. Ao instalar ou jogar, você concorda com eles. Se não concordar, não use o jogo.</p>
+
+  <h2>O jogo</h2>
+  <p>O Pote a Pote é gratuito e exibe anúncios. Você recebe uma licença pessoal, não exclusiva e intransferível para usar o jogo no seu aparelho, para fins não comerciais.</p>
+
+  <h2>Anúncios e ajudas</h2>
+  <p>O jogo mostra um banner, anúncios entre algumas fases e anúncios opcionais que dão ajudas (dica, pote extra e mais desfazer). As ajudas não têm valor em dinheiro, não podem ser trocadas nem transferidas e dependem de haver um anúncio disponível no momento.</p>
+
+  <h2>Compra "Remover anúncios"</h2>
+  <ul>
+    <li>É uma compra única, feita e cobrada pelo <b>Google Play</b>.</li>
+    <li>Remove o banner e os anúncios entre as fases. As ajudas opcionais continuam disponíveis assistindo a um anúncio.</li>
+    <li>Fica ligada à conta Google usada na compra. Em outro aparelho com a mesma conta, use <b>Ajustes → Restaurar compra</b>.</li>
+    <li>Pedidos de reembolso seguem a <a href="https://support.google.com/googleplay/answer/2479637">política de reembolso do Google Play</a>, sem prejuízo dos seus direitos como consumidor.</li>
+  </ul>
+
+  <h2>Progresso e Google Play Games</h2>
+  <p>O progresso fica salvo somente no seu aparelho e é apagado se você desinstalar o jogo ou limpar os dados dele. Entrar no Google Play Games é opcional e segue os termos do Google. Veja também a <a href="privacidade.html">Política de Privacidade</a>.</p>
+
+  <h2>O que não é permitido</h2>
+  <ul>
+    <li>Modificar, copiar ou redistribuir o jogo, ou fazer engenharia reversa dele.</li>
+    <li>Burlar os anúncios ou a compra por meios não oficiais.</li>
+    <li>Clicar em anúncios de forma fraudulenta ou usar programas para manipular conquistas e rankings.</li>
+  </ul>
+
+  <h2>Propriedade intelectual</h2>
+  <p>O nome, a arte, o código e o conteúdo do Pote a Pote pertencem ao desenvolvedor. A fonte Baloo 2 é usada sob a licença SIL Open Font License.</p>
+
+  <h2>Garantias e responsabilidade</h2>
+  <p>O jogo é oferecido como está. O desenvolvedor se esforça para que ele funcione bem, mas não garante que estará sempre disponível ou livre de erros. Na medida permitida pela lei, o desenvolvedor não se responsabiliza por perdas indiretas decorrentes do uso do jogo. Nada nestes termos limita os direitos garantidos pelo Código de Defesa do Consumidor ou pelas leis do seu país.</p>
+
+  <h2>Alterações</h2>
+  <p>O jogo e estes termos podem mudar com o tempo. A versão em vigor fica sempre publicada neste endereço.</p>
+
+  <h2>Lei aplicável e contato</h2>
+  <p>Estes termos seguem as leis do Brasil. Para dúvidas, escreva para <b>raimundofelipy@hotmail.com</b>.</p>
+</main>
+<script>
+  // No site (fora do app) o link "voltar" não faz sentido.
+  if (!window.Capacitor) document.getElementById('back').hidden = true;
+</script>
+</body>
+</html>
